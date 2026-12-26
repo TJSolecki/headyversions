@@ -211,7 +211,7 @@ export function SongView({ songSummary, songDetail, loading, error, onBack, offi
 
                       {officialVersion && officialVersion.names.length > 0 && (
                         <div className="hn-official-line">
-                          official release: {officialVersion.names.join('; ')}
+                          {officialVersion.names.join('; ')}
                         </div>
                       )}
 

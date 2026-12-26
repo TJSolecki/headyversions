@@ -197,7 +197,7 @@ export function HomeView({ songs, meta, sort, onSelectSong, official }: HomeView
                         <>
                           <span className="hn-pipe">|</span>
                           <span className="hn-official">
-                            official release: {officialTop.names.join('; ')}
+                            {officialTop.names.join('; ')}
                           </span>
                         </>
                       )}

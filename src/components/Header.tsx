@@ -83,7 +83,7 @@ export function Header({
         >
           <span className="hn-logo" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="currentColor" focusable="false">
-              <path d="M14.2 1.8 6.9 11.1l3.1-.7-3.6 4.6 3-.6-2.5 7.8L18.1 9.9l-3.6.9 3.2-5-2.8.9Z" />
+              <path d="M18.7 2.2L14.3 3.9L16.0 4.4L9.7 6.3L13.8 7.1L5.8 10.0L10.8 10.0L3.4 14.0L8.0 14.0L3.4 17.2L6.7 17.2L3.1 22.1L7.5 20.1L8.9 20.9L10.2 19.1L12.1 18.4L9.9 17.9L17.1 15.2L12.1 14.7L19.3 11.8L13.5 11.5L20.1 8.3L15.4 8.1L20.9 5.4L17.1 5.4Z" />
             </svg>
           </span>
           <span>HeadyVersions</span>
