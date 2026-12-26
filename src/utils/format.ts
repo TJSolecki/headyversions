@@ -36,17 +36,6 @@ export function formatSlashDate(isoDate: string | null): string {
   return `${Number(m)}/${Number(d)}/${y.slice(-2)}`;
 }
 
-export function formatSyncDate(isoString: string | null | undefined): string {
-  if (!isoString) return '';
-  const d = new Date(isoString);
-  if (Number.isNaN(d.getTime())) return '';
-  return d.toLocaleDateString('en-US', {
-    month: 'short',
-    day: 'numeric',
-    year: 'numeric',
-  });
-}
-
 export function formatNumber(n: number): string {
   return n.toLocaleString('en-US');
 }

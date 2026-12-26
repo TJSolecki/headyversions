@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { IndexSort, ScrapeMeta, SongIndexEntry } from '../types';
-import { filterSongs, formatNumber, formatSyncDate, getFirstLetter } from '../utils/format';
+import { filterSongs, formatNumber, getFirstLetter } from '../utils/format';
 
 interface HomeViewProps {
   songs: SongIndexEntry[];
@@ -98,8 +98,7 @@ export function HomeView({ songs, meta, sort, onSelectSong }: HomeViewProps) {
         <span className="hn-meta-inline">
           {visibleSongs.length}
           {visibleSongs.length !== songs.length ? ` of ${songs.length}` : ''} songs
-          {meta ? ` · ${formatNumber(meta.capturedVersions)} ranked versions` : ''}
-          {meta?.scrapedAt ? ` · synced ${formatSyncDate(meta.scrapedAt)}` : ''}
+          {meta ? `, ${formatNumber(meta.capturedVersions)} ranked versions` : ''}
         </span>
       </div>
 

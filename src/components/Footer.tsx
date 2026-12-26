@@ -1,11 +1,4 @@
-import type { ScrapeMeta } from '../types';
-import { formatSyncDate } from '../utils/format';
-
-interface FooterProps {
-  meta: ScrapeMeta | null;
-}
-
-export function Footer({ meta }: FooterProps) {
+export function Footer() {
   return (
     <footer className="hn-footer">
       <div className="hn-footer-links">
@@ -36,7 +29,6 @@ export function Footer({ meta }: FooterProps) {
           internet archive
         </a>
       </div>
-      {meta?.scrapedAt && <div>Last synced: {formatSyncDate(meta.scrapedAt)} · Read-only top-versions mirror</div>}
     </footer>
   );
 }

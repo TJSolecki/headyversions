@@ -191,7 +191,7 @@ export function App() {
         )}
       </main>
 
-      <Footer meta={meta} />
+      <Footer />
     </div>
   );
 }

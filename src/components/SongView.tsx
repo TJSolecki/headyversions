@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import type { EraKey, SongDetail, SongIndexEntry, VersionSort } from '../types';
-import { ERAS, formatNumber, formatSyncDate, matchesEra } from '../utils/format';
+import { ERAS, formatNumber, matchesEra } from '../utils/format';
 
 interface SongViewProps {
   songSummary: SongIndexEntry | null;
@@ -17,7 +17,6 @@ export function SongView({ songSummary, songDetail, loading, error, onBack }: So
 
   const title = songDetail?.title ?? songSummary?.title ?? 'Loading…';
   const totalVersions = songDetail?.totalVersions ?? songSummary?.totalVersions ?? 0;
-  const sourceUrl = songDetail?.sourceUrl ?? songSummary?.sourceUrl ?? 'https://headyversion.com/';
 
   const availableEras = useMemo(() => {
     if (!songDetail) return ERAS.slice(0, 1);
@@ -66,35 +65,13 @@ export function SongView({ songSummary, songDetail, loading, error, onBack }: So
           </span>
         </div>
 
-        <div className="hn-song-sub">
-          <a
-            href="#/"
-            onClick={(e) => {
-              e.preventDefault();
-              onBack();
-            }}
-          >
-            ← all songs
-          </a>
-          {songDetail && (
-            <>
-              <span className="hn-pipe">|</span>
-              <span>
-                showing top {songDetail.versions.length} of {formatNumber(totalVersions)}
-              </span>
-              {songDetail.scrapedAt && (
-                <>
-                  <span className="hn-pipe">|</span>
-                  <span>synced {formatSyncDate(songDetail.scrapedAt)}</span>
-                </>
-              )}
-            </>
-          )}
-          <span className="hn-pipe">|</span>
-          <a href={sourceUrl} target="_blank" rel="noopener noreferrer">
-            headyversion.com ↗
-          </a>
-        </div>
+        {songDetail && (
+          <div className="hn-song-sub">
+            <span>
+              showing top {songDetail.versions.length} of {formatNumber(totalVersions)}
+            </span>
+          </div>
+        )}
       </div>
 
       {loading && <div className="hn-empty">Loading ranked versions…</div>}
@@ -179,7 +156,7 @@ export function SongView({ songSummary, songDetail, loading, error, onBack }: So
           {filteredVersions.length === 0 ? (
             <div className="hn-empty">
               {songDetail.versions.length === 0
-                ? 'No ranked versions recorded on headyversion.com for this song yet.'
+                ? 'No ranked versions recorded for this song yet.'
                 : 'No versions match the selected era/year filter.'}
               {(era !== 'all' || yearFilter !== 'all') && (
                 <button
@@ -281,10 +258,8 @@ export function SongView({ songSummary, songDetail, loading, error, onBack }: So
 
           {songDetail.hasMorePages && (
             <div className="hn-more-row">
-              Showing top {songDetail.versions.length} highest-rated versions cached in this mirror.{' '}
-              <a href={sourceUrl} target="_blank" rel="noopener noreferrer">
-                View all {formatNumber(totalVersions)} versions on headyversion.com ↗
-              </a>
+              Showing top {songDetail.versions.length} of {formatNumber(totalVersions)}{' '}
+              highest-rated versions.
             </div>
           )}
         </>
