@@ -82,7 +82,9 @@ export function Header({
           }}
         >
           <span className="hn-logo" aria-hidden="true">
-            H
+            <svg viewBox="0 0 24 24" fill="currentColor" focusable="false">
+              <path d="M14.2 1.8 6.9 11.1l3.1-.7-3.6 4.6 3-.6-2.5 7.8L18.1 9.9l-3.6.9 3.2-5-2.8.9Z" />
+            </svg>
           </span>
           <span>HeadyVersions</span>
         </a>

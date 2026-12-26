@@ -1,22 +1,22 @@
 :root {
-  /* Classic Hacker News palette */
-  --outer-bg: #ffffff;
-  --bg: #f6f6ef;
-  --bg-hover: #eeede2;
-  --bar-bg: #ff6600;
-  --bar-ink: #000000;
-  --bar-ink-muted: #2a1100;
-  --border: #e0dfd2;
-  --border-strong: #c8c6b5;
+  /* dead.net palette: deep indigo-violet purple + warm tan/cream */
+  --outer-bg: #e3d5bc;
+  --bg: #efe5d3;
+  --bg-hover: #e7dbc4;
+  --bar-bg: #2a0a6e;
+  --bar-ink: #f6efe0;
+  --bar-ink-muted: #c9bce6;
+  --border: #ddd0b8;
+  --border-strong: #c3b08d;
 
-  --ink: #111111;
-  --ink-secondary: #4a4a45;
-  --ink-muted: #6e6e67;
-  --visited: #555550;
-  --accent: #cc4e00;
-  --accent-bright: #ff6600;
-  --input-bg: #ffffff;
-  --bar-track: #e4e3d7;
+  --ink: #221a33;
+  --ink-secondary: #4d425f;
+  --ink-muted: #6f6478;
+  --visited: #5b4a7a;
+  --accent: #2a0a6e;
+  --accent-bright: #7b1fa2;
+  --input-bg: #fbf7ec;
+  --bar-track: #e0d2b6;
 
   --font-sans: Verdana, -apple-system, BlinkMacSystemFont, 'Segoe UI', Geneva, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -25,23 +25,24 @@
 }
 
 [data-theme='dark'] {
-  --outer-bg: #121211;
-  --bg: #1b1b19;
-  --bg-hover: #242421;
-  --bar-bg: #cc5200;
-  --bar-ink: #ffffff;
-  --bar-ink-muted: #ffe2cc;
-  --border: #2e2e2a;
-  --border-strong: #43433d;
+  /* Dark variant: dead.net dark plum with the same purple header */
+  --outer-bg: #1c1424;
+  --bg: #2b2038;
+  --bg-hover: #372a47;
+  --bar-bg: #2a0a6e;
+  --bar-ink: #f6efe0;
+  --bar-ink-muted: #c9bce6;
+  --border: #443354;
+  --border-strong: #5c4673;
 
-  --ink: #e8e8e2;
-  --ink-secondary: #b5b5ac;
-  --ink-muted: #8b8b82;
-  --visited: #9d9d94;
-  --accent: #ff8533;
-  --accent-bright: #ff7a22;
-  --input-bg: #121211;
-  --bar-track: #2e2e2a;
+  --ink: #f1e9d8;
+  --ink-secondary: #d8cbe8;
+  --ink-muted: #b3a3c4;
+  --visited: #c4a6ff;
+  --accent: #c4a6ff;
+  --accent-bright: #b388ff;
+  --input-bg: #1c1424;
+  --bar-track: #443354;
 }
 
 *,
@@ -111,7 +112,7 @@ button {
   background: var(--bg);
 }
 
-/* ==================== Top Orange Bar ==================== */
+/* ==================== Top Purple Bar ==================== */
 .hn-header {
   background: var(--bar-bg);
   color: var(--bar-ink);
@@ -149,13 +150,18 @@ button {
 .hn-logo {
   display: inline-grid;
   place-items: center;
-  width: 19px;
-  height: 19px;
-  border: 1px solid #ffffff;
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 12px;
-  line-height: 1;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--bar-ink);
+  color: var(--bar-bg);
+  flex-shrink: 0;
+}
+
+.hn-logo svg {
+  width: 15px;
+  height: 15px;
+  display: block;
 }
 
 .hn-nav {
@@ -179,8 +185,10 @@ button {
 }
 
 .hn-nav-btn.is-active {
-  color: #ffffff;
+  color: var(--bar-ink);
   font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .hn-sep {
@@ -203,7 +211,7 @@ button {
   height: 22px;
   padding: 0 6px;
   font-size: 12px;
-  border: 1px solid rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(42, 10, 110, 0.35);
   border-radius: 2px;
   background: var(--input-bg);
   color: var(--ink);
