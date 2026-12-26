@@ -1,0 +1,910 @@
+{
+ "Dave's Picks Vol. 22": {
+  "notes": "Excludes 2017 subscriber bonus disc with 10 additional 12/6/71 tracks.",
+  "segments": [
+   {
+    "date": "1971-12-07",
+    "tracks": 26
+   },
+   {
+    "date": "1971-12-06",
+    "tracks": 12
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dave%27s_Picks_Volume_22",
+  "totalTracks": 38
+ },
+ "Dave's Picks Vol. 3": {
+  "notes": "Complete 10/22/71 on CDs 1-2; 10/21/71 highlights on CD 3.",
+  "segments": [
+   {
+    "date": "1971-10-22",
+    "tracks": 24
+   },
+   {
+    "date": "1971-10-21",
+    "tracks": 10
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Daves_Picks_3.htm",
+  "totalTracks": 34
+ },
+ "Dave's Picks Vol. 36": {
+  "notes": "Two complete shows in order.",
+  "segments": [
+   {
+    "date": "1987-03-26",
+    "tracks": 20
+   },
+   {
+    "date": "1987-03-27",
+    "tracks": 18
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dave%27s_Picks_Volume_36",
+  "totalTracks": 38
+ },
+ "Dave's Picks Vol. 40": {
+  "notes": "7/19/90 encore omitted. Deaddisc inline list appears to omit a Jam track in the 7/18 second set; other tracklists/sequence numbering support 20 tracks for 7/18.",
+  "segments": [
+   {
+    "date": "1990-07-18",
+    "tracks": 20
+   },
+   {
+    "date": "1990-07-19",
+    "tracks": 17
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Daves_Picks_40.htm",
+  "totalTracks": 37
+ },
+ "Dave's Picks Vol. 43": {
+  "notes": "Dates are interleaved across discs; four segments required.",
+  "segments": [
+   {
+    "date": "1969-11-02",
+    "tracks": 9
+   },
+   {
+    "date": "1969-12-26",
+    "tracks": 5
+   },
+   {
+    "date": "1969-11-02",
+    "tracks": 4
+   },
+   {
+    "date": "1969-12-26",
+    "tracks": 11
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Daves_Picks_43.htm",
+  "totalTracks": 29
+ },
+ "Dave's Picks Vol. 45": {
+  "notes": "10/2 encore appears on CD 3 before rest of second set on CD 4; date remains contiguous.",
+  "segments": [
+   {
+    "date": "1977-10-01",
+    "tracks": 21
+   },
+   {
+    "date": "1977-10-02",
+    "tracks": 19
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Daves_Picks_45.htm",
+  "totalTracks": 40
+ },
+ "Dave's Picks Vol. 49": {
+  "notes": "4/28 encore tracks at end of CD 3 before CD 4 second set; date remains contiguous.",
+  "segments": [
+   {
+    "date": "1985-04-27",
+    "tracks": 22
+   },
+   {
+    "date": "1985-04-28",
+    "tracks": 19
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Daves_Picks_49.htm",
+  "totalTracks": 41
+ },
+ "Dave's Picks Vol. 56": {
+  "notes": "3/20 encore omitted; Drums/Space shortened.",
+  "segments": [
+   {
+    "date": "1981-03-20",
+    "tracks": 22
+   },
+   {
+    "date": "1981-03-21",
+    "tracks": 21
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dave%27s_Picks_Volume_56",
+  "totalTracks": 43
+ },
+ "Dave's Picks Vol. 6": {
+  "notes": "Release order puts 2/2/70 before 12/20/69. Excludes 2013 subscriber bonus disc (1969-12-21, 11 tracks).",
+  "segments": [
+   {
+    "date": "1970-02-02",
+    "tracks": 15
+   },
+   {
+    "date": "1969-12-20",
+    "tracks": 12
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dave%27s_Picks_Volume_6",
+  "totalTracks": 27
+ },
+ "Dave's Picks Vol. 60": {
+  "notes": "Each show's encore placed on first disc for that show, before second-set disc; dates remain contiguous.",
+  "segments": [
+   {
+    "date": "1984-04-13",
+    "tracks": 20
+   },
+   {
+    "date": "1984-04-14",
+    "tracks": 17
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dave%27s_Picks_Volume_60",
+  "totalTracks": 37
+ },
+ "Dick's Picks Vol. 16": {
+  "notes": "Filler is final track (Turn On Your Lovelight) from 11/7/69.",
+  "segments": [
+   {
+    "date": "1969-11-08",
+    "tracks": 24
+   },
+   {
+    "date": "1969-11-07",
+    "tracks": 1
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Dicks_Pick_16.htm",
+  "totalTracks": 25
+ },
+ "Dick's Picks Vol. 17": {
+  "notes": "Filler is final two tracks (Samson and Delilah, Eyes of the World) from 3/31/91. One deaddisc line erroneously says March 3; heading/Wikipedia say March 31.",
+  "segments": [
+   {
+    "date": "1991-09-25",
+    "tracks": 22
+   },
+   {
+    "date": "1991-03-31",
+    "tracks": 2
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dick%27s_Picks_Volume_17",
+  "totalTracks": 24
+ },
+ "Dick's Picks Vol. 27": {
+  "notes": "Filler is final four tracks from 12/17/92.",
+  "segments": [
+   {
+    "date": "1992-12-16",
+    "tracks": 18
+   },
+   {
+    "date": "1992-12-17",
+    "tracks": 4
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Dicks_Pick_27.htm",
+  "totalTracks": 22
+ },
+ "Dick's Picks Vol. 34": {
+  "notes": "11/2/77 bonus material split across CDs 2 and 3; four segments required.",
+  "segments": [
+   {
+    "date": "1977-11-05",
+    "tracks": 14
+   },
+   {
+    "date": "1977-11-02",
+    "tracks": 5
+   },
+   {
+    "date": "1977-11-05",
+    "tracks": 7
+   },
+   {
+    "date": "1977-11-02",
+    "tracks": 2
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dick's_Picks_Volume_34",
+  "totalTracks": 28
+ },
+ "Dick's Picks Vol. 36": {
+  "notes": "Filler is final three tracks (He's Gone, The Other One, Wharf Rat) from 9/3/72.",
+  "segments": [
+   {
+    "date": "1972-09-21",
+    "tracks": 27
+   },
+   {
+    "date": "1972-09-03",
+    "tracks": 3
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dick's_Picks_Volume_36",
+  "totalTracks": 30
+ },
+ "Enjoying the Ride": {
+  "notes": "Huge compilation-style box: 60 CDs plus a cassette, >450 tracks, 20-21 venues. 17 complete concerts (some with bonus tracks from other concerts at same venue), 3 recordings curated/compiled from multiple performances (Fillmore West, Fillmore East, Boston Music Hall), 1 partial concert on cassette, plus bonus-track CDs. Not segmentable by simple date blocks; per-track dates needed.",
+  "segments": null,
+  "source": "https://www.deaddisc.com/disc/Enjoying_The_Ride.htm",
+  "totalTracks": null
+ },
+ "Fillmore West 1969: The Complete Recordings": {
+  "notes": "4 complete shows, 10 CDs, 51 tracks. That's It for the Other One (Cryptical/Other One/Cryptical) is a single track each night. Bonus disc belonged to the separate 3-CD Compilation preorder, not this box.",
+  "segments": [
+   {
+    "date": "1969-02-27",
+    "tracks": 10
+   },
+   {
+    "date": "1969-02-28",
+    "tracks": 16
+   },
+   {
+    "date": "1969-03-01",
+    "tracks": 11
+   },
+   {
+    "date": "1969-03-02",
+    "tracks": 14
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Fillmore_West_1969_The_Complete_Recordings.htm",
+  "totalTracks": 51
+ },
+ "Friend of the Devils: April 1978": {
+  "notes": "8 complete shows, 19 CDs.",
+  "segments": [
+   {
+    "date": "1978-04-06",
+    "tracks": 19
+   },
+   {
+    "date": "1978-04-07",
+    "tracks": 20
+   },
+   {
+    "date": "1978-04-08",
+    "tracks": 19
+   },
+   {
+    "date": "1978-04-10",
+    "tracks": 19
+   },
+   {
+    "date": "1978-04-11",
+    "tracks": 20
+   },
+   {
+    "date": "1978-04-12",
+    "tracks": 22
+   },
+   {
+    "date": "1978-04-14",
+    "tracks": 19
+   },
+   {
+    "date": "1978-04-16",
+    "tracks": 19
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Friend_Of_The_Devils_April_1978.htm",
+  "totalTracks": 157
+ },
+ "Giants Stadium 1987, 1989, 1991": {
+  "notes": "5 complete shows (not 3), 14 CDs. Excludes DVD/Blu-ray duplicate of 6/17/91.",
+  "segments": [
+   {
+    "date": "1987-07-12",
+    "tracks": 18
+   },
+   {
+    "date": "1989-07-09",
+    "tracks": 19
+   },
+   {
+    "date": "1989-07-10",
+    "tracks": 19
+   },
+   {
+    "date": "1991-06-16",
+    "tracks": 18
+   },
+   {
+    "date": "1991-06-17",
+    "tracks": 22
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Giants_1987_1989_1991.htm",
+  "totalTracks": 96
+ },
+ "Here Comes Sunshine 1973": {
+  "notes": "5 complete shows, 17 CDs. GratefulDB mislabels third 6/9 disc as CD 12 again (it is CD 13 position).",
+  "segments": [
+   {
+    "date": "1973-05-13",
+    "tracks": 31
+   },
+   {
+    "date": "1973-05-20",
+    "tracks": 31
+   },
+   {
+    "date": "1973-05-26",
+    "tracks": 31
+   },
+   {
+    "date": "1973-06-09",
+    "tracks": 26
+   },
+   {
+    "date": "1973-06-10",
+    "tracks": 31
+   }
+  ],
+  "source": "https://www.gratefuldb.com/releases/94",
+  "totalTracks": 150
+ },
+ "In and Out of the Garden": {
+  "notes": "Full title: In and Out of the Garden: Madison Square Garden '81, '82, '83. 17 CDs, 6 shows; counts confirmed directly from deaddisc disc listings.",
+  "segments": [
+   {
+    "date": "1981-03-09",
+    "tracks": 21
+   },
+   {
+    "date": "1981-03-10",
+    "tracks": 24
+   },
+   {
+    "date": "1982-09-20",
+    "tracks": 22
+   },
+   {
+    "date": "1982-09-21",
+    "tracks": 22
+   },
+   {
+    "date": "1983-10-11",
+    "tracks": 20
+   },
+   {
+    "date": "1983-10-12",
+    "tracks": 20
+   }
+  ],
+  "source": "http://deaddisc.com/disc/InAndOut.htm",
+  "totalTracks": 129
+ },
+ "July 1978: The Complete Recordings": {
+  "notes": "5 complete shows.",
+  "segments": [
+   {
+    "date": "1978-07-01",
+    "tracks": 16
+   },
+   {
+    "date": "1978-07-03",
+    "tracks": 18
+   },
+   {
+    "date": "1978-07-05",
+    "tracks": 21
+   },
+   {
+    "date": "1978-07-07",
+    "tracks": 22
+   },
+   {
+    "date": "1978-07-08",
+    "tracks": 22
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/July1978.htm",
+  "totalTracks": 99
+ },
+ "June 1976": {
+  "notes": "5 complete shows.",
+  "segments": [
+   {
+    "date": "1976-06-10",
+    "tracks": 22
+   },
+   {
+    "date": "1976-06-11",
+    "tracks": 24
+   },
+   {
+    "date": "1976-06-14",
+    "tracks": 23
+   },
+   {
+    "date": "1976-06-15",
+    "tracks": 21
+   },
+   {
+    "date": "1976-06-19",
+    "tracks": 20
+   }
+  ],
+  "source": "https://deaddisc.com/disc/June_1976.htm",
+  "totalTracks": 110
+ },
+ "Listen to the River": {
+  "notes": "Full title: Listen to the River: St. Louis '71 '72 '73. Final show splits Weather Report Suite into three tracks.",
+  "segments": [
+   {
+    "date": "1971-12-09",
+    "tracks": 21
+   },
+   {
+    "date": "1971-12-10",
+    "tracks": 28
+   },
+   {
+    "date": "1972-10-17",
+    "tracks": 31
+   },
+   {
+    "date": "1972-10-18",
+    "tracks": 24
+   },
+   {
+    "date": "1972-10-19",
+    "tracks": 29
+   },
+   {
+    "date": "1973-10-29",
+    "tracks": 25
+   },
+   {
+    "date": "1973-10-30",
+    "tracks": 24
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Listen_To_The_River.htm",
+  "totalTracks": 182
+ },
+ "Lyceum '72": {
+  "notes": "Lyceum '72: The Complete Recordings, 24-LP set (also digital). Counts from LP track listing; total 112 matches GratefulDB. Originally part of Europe '72: The Complete Recordings.",
+  "segments": [
+   {
+    "date": "1972-05-23",
+    "tracks": 30
+   },
+   {
+    "date": "1972-05-24",
+    "tracks": 26
+   },
+   {
+    "date": "1972-05-25",
+    "tracks": 27
+   },
+   {
+    "date": "1972-05-26",
+    "tracks": 29
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Lyceum_72_Complete.htm",
+  "totalTracks": 112
+ },
+ "May 1977": {
+  "notes": "5 complete shows.",
+  "segments": [
+   {
+    "date": "1977-05-11",
+    "tracks": 24
+   },
+   {
+    "date": "1977-05-12",
+    "tracks": 21
+   },
+   {
+    "date": "1977-05-13",
+    "tracks": 20
+   },
+   {
+    "date": "1977-05-15",
+    "tracks": 21
+   },
+   {
+    "date": "1977-05-17",
+    "tracks": 25
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/May_1977.htm",
+  "totalTracks": 111
+ },
+ "May 1977: Get Shown the Light": {
+  "notes": "4 complete shows.",
+  "segments": [
+   {
+    "date": "1977-05-05",
+    "tracks": 19
+   },
+   {
+    "date": "1977-05-07",
+    "tracks": 20
+   },
+   {
+    "date": "1977-05-08",
+    "tracks": 20
+   },
+   {
+    "date": "1977-05-09",
+    "tracks": 21
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/May1977_GSTL.htm",
+  "totalTracks": 80
+ },
+ "Pacific Northwest '73-'74: The Complete Recordings": {
+  "notes": "6 complete shows.",
+  "segments": [
+   {
+    "date": "1973-06-22",
+    "tracks": 30
+   },
+   {
+    "date": "1973-06-24",
+    "tracks": 27
+   },
+   {
+    "date": "1973-06-26",
+    "tracks": 30
+   },
+   {
+    "date": "1974-05-17",
+    "tracks": 26
+   },
+   {
+    "date": "1974-05-19",
+    "tracks": 30
+   },
+   {
+    "date": "1974-05-21",
+    "tracks": 23
+   }
+  ],
+  "source": "https://www.gratefuldb.com/releases/88",
+  "totalTracks": 166
+ },
+ "Spring 1990 box": {
+  "notes": "Spring 1990 (2012), 6 complete shows on 18 CDs, plus 6 bonus tracks from 1990-03-24 placed after the 3/26 show (end of its disc 3). Total 125 matches GratefulDB.",
+  "segments": [
+   {
+    "date": "1990-03-16",
+    "tracks": 20
+   },
+   {
+    "date": "1990-03-19",
+    "tracks": 19
+   },
+   {
+    "date": "1990-03-22",
+    "tracks": 21
+   },
+   {
+    "date": "1990-03-26",
+    "tracks": 20
+   },
+   {
+    "date": "1990-03-24",
+    "tracks": 6
+   },
+   {
+    "date": "1990-03-30",
+    "tracks": 21
+   },
+   {
+    "date": "1990-04-02",
+    "tracks": 18
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Spring_1990_(album)",
+  "totalTracks": 125
+ },
+ "Spring 1990: The Other One": {
+  "notes": "Spring 1990 (The Other One), 8 complete shows on 23 CDs. Total 159 matches GratefulDB.",
+  "segments": [
+   {
+    "date": "1990-03-14",
+    "tracks": 20
+   },
+   {
+    "date": "1990-03-18",
+    "tracks": 21
+   },
+   {
+    "date": "1990-03-21",
+    "tracks": 20
+   },
+   {
+    "date": "1990-03-25",
+    "tracks": 20
+   },
+   {
+    "date": "1990-03-28",
+    "tracks": 19
+   },
+   {
+    "date": "1990-03-29",
+    "tracks": 17
+   },
+   {
+    "date": "1990-04-01",
+    "tracks": 22
+   },
+   {
+    "date": "1990-04-03",
+    "tracks": 20
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Spring_1990_(The_Other_One)",
+  "totalTracks": 159
+ },
+ "Summer Magic 1985": {
+  "notes": "7 complete shows (not 3), 20 CDs. Total 142 per GratefulDB (https://www.gratefuldb.com/releases/1558); That's It for the Other One counted as one track on 6/16. Deadiverse's 145 counts suite parts separately. Includes Tuning fun track on 6/14 CD 2.",
+  "segments": [
+   {
+    "date": "1985-06-14",
+    "tracks": 21
+   },
+   {
+    "date": "1985-06-15",
+    "tracks": 21
+   },
+   {
+    "date": "1985-06-16",
+    "tracks": 20
+   },
+   {
+    "date": "1985-06-27",
+    "tracks": 22
+   },
+   {
+    "date": "1985-06-28",
+    "tracks": 18
+   },
+   {
+    "date": "1985-06-30",
+    "tracks": 21
+   },
+   {
+    "date": "1985-07-01",
+    "tracks": 19
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Summer_Magic_1985.htm",
+  "totalTracks": 142
+ },
+ "Winterland 1973: The Complete Recordings": {
+  "notes": "Excludes early-copy bonus CD from 1973-12-04 (9 tracks). Weather Report Suite counted as one track each night.",
+  "segments": [
+   {
+    "date": "1973-11-09",
+    "tracks": 25
+   },
+   {
+    "date": "1973-11-10",
+    "tracks": 24
+   },
+   {
+    "date": "1973-11-11",
+    "tracks": 23
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Winterland_1973_The_Complete_Recordings.htm",
+  "totalTracks": 72
+ },
+ "Winterland June 1977": {
+  "notes": "Excludes early-copy bonus CD from 1977-05-12 (8 tracks).",
+  "segments": [
+   {
+    "date": "1977-06-07",
+    "tracks": 22
+   },
+   {
+    "date": "1977-06-08",
+    "tracks": 23
+   },
+   {
+    "date": "1977-06-09",
+    "tracks": 23
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Winterland_June_1977_The_Complete_Recordings.htm",
+  "totalTracks": 68
+ },
+ "In and Out of the Garden: Madison Square Garden ’81, ’82, ’83": {
+  "notes": "Full title: In and Out of the Garden: Madison Square Garden '81, '82, '83. 17 CDs, 6 shows; counts confirmed directly from deaddisc disc listings.",
+  "segments": [
+   {
+    "date": "1981-03-09",
+    "tracks": 21
+   },
+   {
+    "date": "1981-03-10",
+    "tracks": 24
+   },
+   {
+    "date": "1982-09-20",
+    "tracks": 22
+   },
+   {
+    "date": "1982-09-21",
+    "tracks": 22
+   },
+   {
+    "date": "1983-10-11",
+    "tracks": 20
+   },
+   {
+    "date": "1983-10-12",
+    "tracks": 20
+   }
+  ],
+  "source": "http://deaddisc.com/disc/InAndOut.htm",
+  "totalTracks": 129
+ },
+ "Listen to the River: St. Louis ’71 ’72 ’73": {
+  "notes": "Full title: Listen to the River: St. Louis '71 '72 '73. Final show splits Weather Report Suite into three tracks.",
+  "segments": [
+   {
+    "date": "1971-12-09",
+    "tracks": 21
+   },
+   {
+    "date": "1971-12-10",
+    "tracks": 28
+   },
+   {
+    "date": "1972-10-17",
+    "tracks": 31
+   },
+   {
+    "date": "1972-10-18",
+    "tracks": 24
+   },
+   {
+    "date": "1972-10-19",
+    "tracks": 29
+   },
+   {
+    "date": "1973-10-29",
+    "tracks": 25
+   },
+   {
+    "date": "1973-10-30",
+    "tracks": 24
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Listen_To_The_River.htm",
+  "totalTracks": 182
+ },
+ "Lyceum ’72: The Complete Recordings": {
+  "notes": "Lyceum '72: The Complete Recordings, 24-LP set (also digital). Counts from LP track listing; total 112 matches GratefulDB. Originally part of Europe '72: The Complete Recordings.",
+  "segments": [
+   {
+    "date": "1972-05-23",
+    "tracks": 30
+   },
+   {
+    "date": "1972-05-24",
+    "tracks": 26
+   },
+   {
+    "date": "1972-05-25",
+    "tracks": 27
+   },
+   {
+    "date": "1972-05-26",
+    "tracks": 29
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Lyceum_72_Complete.htm",
+  "totalTracks": 112
+ },
+ "Pacific Northwest ’73–’74: The Complete Recordings": {
+  "notes": "6 complete shows.",
+  "segments": [
+   {
+    "date": "1973-06-22",
+    "tracks": 30
+   },
+   {
+    "date": "1973-06-24",
+    "tracks": 27
+   },
+   {
+    "date": "1973-06-26",
+    "tracks": 30
+   },
+   {
+    "date": "1974-05-17",
+    "tracks": 26
+   },
+   {
+    "date": "1974-05-19",
+    "tracks": 30
+   },
+   {
+    "date": "1974-05-21",
+    "tracks": 23
+   }
+  ],
+  "source": "https://www.gratefuldb.com/releases/88",
+  "totalTracks": 166
+ },
+ "Spring 1990": {
+  "notes": "Spring 1990 (2012), 6 complete shows on 18 CDs, plus 6 bonus tracks from 1990-03-24 placed after the 3/26 show (end of its disc 3). Total 125 matches GratefulDB.",
+  "segments": [
+   {
+    "date": "1990-03-16",
+    "tracks": 20
+   },
+   {
+    "date": "1990-03-19",
+    "tracks": 19
+   },
+   {
+    "date": "1990-03-22",
+    "tracks": 21
+   },
+   {
+    "date": "1990-03-26",
+    "tracks": 20
+   },
+   {
+    "date": "1990-03-24",
+    "tracks": 6
+   },
+   {
+    "date": "1990-03-30",
+    "tracks": 21
+   },
+   {
+    "date": "1990-04-02",
+    "tracks": 18
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Spring_1990_(album)",
+  "totalTracks": 125
+ },
+ "Winterland June 1977: The Complete Recordings": {
+  "notes": "Excludes early-copy bonus CD from 1977-05-12 (8 tracks).",
+  "segments": [
+   {
+    "date": "1977-06-07",
+    "tracks": 22
+   },
+   {
+    "date": "1977-06-08",
+    "tracks": 23
+   },
+   {
+    "date": "1977-06-09",
+    "tracks": 23
+   }
+  ],
+  "source": "https://www.deaddisc.com/disc/Winterland_June_1977_The_Complete_Recordings.htm",
+  "totalTracks": 68
+ }
+}

@@ -67,3 +67,15 @@ export interface EraDef {
   min: number;
   max: number;
 }
+
+export interface OfficialReleasesData {
+  v: number;
+  releases: string[];
+  // key: `${songId}|${showDate}` -> [releaseIndex, releaseIndex?, spotifyTrackId?]
+  tracks: Record<string, Array<number | string>>;
+}
+
+export interface OfficialReleaseMatch {
+  names: string[];
+  spotifyUrl: string | null;
+}

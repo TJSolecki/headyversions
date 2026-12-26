@@ -3,7 +3,7 @@ import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { HomeView } from './components/HomeView';
 import { SongView } from './components/SongView';
-import type { IndexSort, ScrapeMeta, SongDetail, SongIndexEntry } from './types';
+import type { IndexSort, OfficialReleasesData, ScrapeMeta, SongDetail, SongIndexEntry } from './types';
 
 function parseSongIdFromHash(hash: string): number | null {
   const m = hash.match(/^#\/song\/(\d+)/);
@@ -29,6 +29,7 @@ interface SongFetchState {
 export function App() {
   const [songs, setSongs] = useState<SongIndexEntry[]>([]);
   const [meta, setMeta] = useState<ScrapeMeta | null>(null);
+  const [official, setOfficial] = useState<OfficialReleasesData | null>(null);
   const [indexLoading, setIndexLoading] = useState(true);
   const [indexError, setIndexError] = useState<string | null>(null);
 
@@ -70,11 +71,15 @@ export function App() {
       fetch('./data/meta.json')
         .then((r) => (r.ok ? (r.json() as Promise<ScrapeMeta>) : null))
         .catch(() => null),
+      fetch('./data/official-releases.json')
+        .then((r) => (r.ok ? (r.json() as Promise<OfficialReleasesData>) : null))
+        .catch(() => null),
     ])
-      .then(([indexData, metaData]) => {
+      .then(([indexData, metaData, officialData]) => {
         if (cancelled) return;
         setSongs(indexData);
         setMeta(metaData);
+        setOfficial(officialData);
         setIndexLoading(false);
       })
       .catch((err) => {
@@ -181,13 +186,14 @@ export function App() {
             loading={currentLoading}
             error={currentError}
             onBack={navigateHome}
+            official={official}
           />
         ) : indexLoading ? (
           <div className="hn-empty">Loading song index…</div>
         ) : indexError ? (
           <div className="hn-empty">Failed to load song index ({indexError}).</div>
         ) : (
-          <HomeView songs={songs} meta={meta} sort={sort} onSelectSong={navigateSong} />
+          <HomeView songs={songs} meta={meta} sort={sort} onSelectSong={navigateSong} official={official} />
         )}
       </main>
 

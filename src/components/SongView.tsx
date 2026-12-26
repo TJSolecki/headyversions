@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
-import type { EraKey, SongDetail, SongIndexEntry, VersionSort } from '../types';
+import type { EraKey, OfficialReleasesData, SongDetail, SongIndexEntry, VersionSort } from '../types';
+import { officialMatch } from '../utils/official';
 import { ERAS, formatNumber, matchesEra } from '../utils/format';
 
 interface SongViewProps {
@@ -8,9 +9,10 @@ interface SongViewProps {
   loading: boolean;
   error: string | null;
   onBack: () => void;
+  official: OfficialReleasesData | null;
 }
 
-export function SongView({ songSummary, songDetail, loading, error, onBack }: SongViewProps) {
+export function SongView({ songSummary, songDetail, loading, error, onBack, official }: SongViewProps) {
   const [era, setEra] = useState<EraKey>('all');
   const [yearFilter, setYearFilter] = useState<string>('all');
   const [sort, setSort] = useState<VersionSort>('votes');
@@ -174,7 +176,8 @@ export function SongView({ songSummary, songDetail, loading, error, onBack }: So
             <ol className="hn-list">
               {filteredVersions.map((v) => {
                 const pct = Math.max(4, Math.round((v.votes / maxVotes) * 100));
-                const listenPrimary = v.relistenUrl || v.headyArchiveUrl || v.archiveSearchUrl;
+                const listenPrimary = v.relistenUrl || v.headyArchiveUrl;
+                const officialVersion = officialMatch(official, songDetail.id, v.date);
 
                 return (
                   <li key={`${v.submissionId ?? v.rank}-${v.date ?? ''}`} className="hn-version-row">
@@ -206,6 +209,12 @@ export function SongView({ songSummary, songDetail, loading, error, onBack }: So
 
                       {v.description && <p className="hn-version-note">{v.description}</p>}
 
+                      {officialVersion && officialVersion.names.length > 0 && (
+                        <div className="hn-official-line">
+                          official release: {officialVersion.names.join('; ')}
+                        </div>
+                      )}
+
                       <div className="hn-subtext">
                         <span className="hn-mono">{v.votes === 1 ? '1 vote' : `${v.votes} votes`}</span>
                         {v.relistenUrl && (
@@ -224,11 +233,15 @@ export function SongView({ songSummary, songDetail, loading, error, onBack }: So
                             </a>
                           </>
                         )}
-                        {v.archiveSearchUrl && (
+                        {officialVersion?.spotifyUrl && (
                           <>
                             <span className="hn-pipe">|</span>
-                            <a href={v.archiveSearchUrl} target="_blank" rel="noopener noreferrer">
-                              ia search
+                            <a
+                              href={officialVersion.spotifyUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              spotify
                             </a>
                           </>
                         )}

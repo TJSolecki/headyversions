@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { IndexSort, ScrapeMeta, SongIndexEntry } from '../types';
+import type { IndexSort, OfficialReleasesData, ScrapeMeta, SongIndexEntry } from '../types';
+import { officialMatch } from '../utils/official';
 import { filterSongs, formatNumber, getFirstLetter } from '../utils/format';
 
 interface HomeViewProps {
@@ -7,11 +8,12 @@ interface HomeViewProps {
   meta: ScrapeMeta | null;
   sort: IndexSort;
   onSelectSong: (song: SongIndexEntry) => void;
+  official: OfficialReleasesData | null;
 }
 
 const LETTERS = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
 
-export function HomeView({ songs, meta, sort, onSelectSong }: HomeViewProps) {
+export function HomeView({ songs, meta, sort, onSelectSong, official }: HomeViewProps) {
   const [query, setQuery] = useState('');
   const [letter, setLetter] = useState<string>('ALL');
   const searchRef = useRef<HTMLInputElement>(null);
@@ -138,9 +140,7 @@ export function HomeView({ songs, meta, sort, onSelectSong }: HomeViewProps) {
             const relistenUrl = song.topDate
               ? `https://relisten.net/grateful-dead/${song.topDate.replace(/-/g, '/')}`
               : null;
-            const archiveSearchUrl = song.topDate
-              ? `https://archive.org/search?query=date%3A${encodeURIComponent(song.topDate)}+AND+collection%3AGratefulDead`
-              : null;
+            const officialTop = officialMatch(official, song.id, song.topDate);
 
             return (
               <li key={song.id} className="hn-item">
@@ -185,12 +185,20 @@ export function HomeView({ songs, meta, sort, onSelectSong }: HomeViewProps) {
                           </a>
                         </>
                       )}
-                      {archiveSearchUrl && (
+                      {officialTop?.spotifyUrl && (
                         <>
                           <span className="hn-pipe">|</span>
-                          <a href={archiveSearchUrl} target="_blank" rel="noopener noreferrer">
-                            archive
+                          <a href={officialTop.spotifyUrl} target="_blank" rel="noopener noreferrer">
+                            spotify
                           </a>
+                        </>
+                      )}
+                      {officialTop && officialTop.names.length > 0 && (
+                        <>
+                          <span className="hn-pipe">|</span>
+                          <span className="hn-official">
+                            official release: {officialTop.names.join('; ')}
+                          </span>
                         </>
                       )}
                     </div>
